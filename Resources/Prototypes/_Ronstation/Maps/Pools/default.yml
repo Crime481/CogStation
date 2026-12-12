@@ -2,6 +2,8 @@
 - type: gameMapPool
   id: DefaultStarlightMapPool
   maps:
+  - RonstationAtlas4
+  - RonstationOmega
   - StarlightBagel
   - StarlightCog
   - StarlightCork
@@ -14,7 +16,6 @@
   - StarlightMing
   - StarlightOasis
   - StarlightOrwell
-  - RonstationAtlas4
   - StarlightRefinery
   - StarlightSaltern
   - StarlightSepultum
