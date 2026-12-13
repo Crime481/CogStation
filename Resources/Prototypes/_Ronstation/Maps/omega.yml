@@ -18,7 +18,7 @@
         - type: StationJobs
           availableJobs: # 48 jobs total w/o latejoins & interns, 57 jobs total w/ latejoins & interns
             
-            # will have to be checked to be in sync with the in-game map AND build's custom jobs
+            # will have to be checked to be in sync with the in-game map and build's custom jobs
             
             #command (7)
             Captain: [ 1, 1 ]
@@ -63,5 +63,5 @@
             Mime: [ 1, 1 ]
             Musician: [ 1, 1 ]
             #silicon (3)
-            StationAi: [ 1, 1 ]
+            StationAi: [ 1, 1 ] # AI meant to be in NT personnel job category because they have NT encryption key and are NT aligned during Code Epsilon
             Borg: [ 2, 2 ]
