@@ -5,7 +5,7 @@
   playTimeTracker: JobSurgeon
   requirements:
     - !type:RoleTimeRequirement # Ronstation start
-      department: JobMedicalDoctor
+      role: JobMedicalDoctor
       time: 2h # Ronstation end
   startingGear: SurgeonGear
   icon: "JobIconSurgeon"
